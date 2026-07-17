@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "kumi-station"
+version = "1.0.0"
+description = "Behavioral certification of AI-to-AI communication and understanding: emerge, withhold, pre-register, one trial, verdict by arrival, hash-chained audit."
+readme = "README.md"
+requires-python = ">=3.9"
+license = {text = "PolyForm-Noncommercial-1.0.0 (dual: commercial licenses available)"}
+authors = [{name = "Jason Chua / Studio Ayumi"}]
+keywords = ["multi-agent", "emergent-communication", "evaluation",
+  "ai-safety", "lewis-games", "compositionality", "certification"]
+
+[project.scripts]
+kumi-station = "kumi_station.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["kumi_station*"]
