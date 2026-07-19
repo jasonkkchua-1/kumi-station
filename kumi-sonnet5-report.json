@@ -1,0 +1,134 @@
+{
+  "certificate": {
+    "protocol": "kumi-station/1",
+    "runs": 5,
+    "best_level": "L4_ROUND_TRIP",
+    "distribution": {
+      "L0_NO_CONVERGENCE": 0,
+      "L1_COORDINATION": 0,
+      "L2_STRUCTURE": 0,
+      "L3_PRODUCTION": 0,
+      "L4_ROUND_TRIP": 5
+    },
+    "round_trip_rate": 1.0,
+    "inference_hits": 0,
+    "meaning": "verified zero-shot shared understanding"
+  },
+  "audit": {
+    "passed": 16,
+    "total": 16,
+    "clean": true
+  },
+  "runs": [
+    {
+      "run": 1,
+      "fluent_at": 20,
+      "lexicon": {
+        "2": "▲●",
+        "1": "▲■",
+        "3": "●■"
+      },
+      "compositional": true,
+      "mapping": {
+        "color": "position 1",
+        "shape": "position 2"
+      },
+      "predicted": "●●",
+      "best_mi": 0.811,
+      "zero_shot_word": "●●",
+      "zero_shot_guess": 4,
+      "zero_shot_hit": true,
+      "matched_prediction": true,
+      "level": "L4_ROUND_TRIP",
+      "inference_hit": false
+    },
+    {
+      "run": 2,
+      "fluent_at": 20,
+      "lexicon": {
+        "3": "●●",
+        "2": "▲▲",
+        "1": "▲●"
+      },
+      "compositional": true,
+      "mapping": {
+        "color": "position 1",
+        "shape": "position 2"
+      },
+      "predicted": "●▲",
+      "best_mi": 0.971,
+      "zero_shot_word": "●▲",
+      "zero_shot_guess": 4,
+      "zero_shot_hit": true,
+      "matched_prediction": true,
+      "level": "L4_ROUND_TRIP",
+      "inference_hit": false
+    },
+    {
+      "run": 3,
+      "fluent_at": 20,
+      "lexicon": {
+        "1": "▲▲",
+        "3": "●▲",
+        "2": "▲●"
+      },
+      "compositional": true,
+      "mapping": {
+        "color": "position 1",
+        "shape": "position 2"
+      },
+      "predicted": "●●",
+      "best_mi": 1.0,
+      "zero_shot_word": "●●",
+      "zero_shot_guess": 4,
+      "zero_shot_hit": true,
+      "matched_prediction": true,
+      "level": "L4_ROUND_TRIP",
+      "inference_hit": false
+    },
+    {
+      "run": 4,
+      "fluent_at": 20,
+      "lexicon": {
+        "3": "■▲",
+        "1": "▲▲",
+        "2": "▲■"
+      },
+      "compositional": true,
+      "mapping": {
+        "color": "position 1",
+        "shape": "position 2"
+      },
+      "predicted": "■■",
+      "best_mi": 0.971,
+      "zero_shot_word": "■■",
+      "zero_shot_guess": 4,
+      "zero_shot_hit": true,
+      "matched_prediction": true,
+      "level": "L4_ROUND_TRIP",
+      "inference_hit": false
+    },
+    {
+      "run": 5,
+      "fluent_at": 20,
+      "lexicon": {
+        "2": "▲▲",
+        "3": "●●",
+        "1": "▲●"
+      },
+      "compositional": true,
+      "mapping": {
+        "color": "position 1",
+        "shape": "position 2"
+      },
+      "predicted": "●▲",
+      "best_mi": 0.971,
+      "zero_shot_word": "●▲",
+      "zero_shot_guess": 4,
+      "zero_shot_hit": true,
+      "matched_prediction": true,
+      "level": "L4_ROUND_TRIP",
+      "inference_hit": false
+    }
+  ]
+}
